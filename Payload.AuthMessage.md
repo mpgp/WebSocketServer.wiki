@@ -18,15 +18,14 @@ ws.send(JSON.stringify({
 {
 	Type: "AUTH_MESSAGE",
 	Payload: {
-		Status: 1
+		Message: "SUCCESS"
 	}
 }
 // [error] server -> client
 {
 	Type: "AUTH_MESSAGE",
 	Payload: {
-		Message: "Error: the user name <admin2018> is already in use!",
-		Status: 0
+		Message: "ERROR.ALREADY_CONNECTED"
 	}
 }
 ```
