@@ -29,4 +29,11 @@ ws.send(JSON.stringify({
 		Message: "ERROR.ALREADY_CONNECTED"
 	}
 }
+// [error] server -> client
+{
+	Type: "AUTH_MESSAGE",
+	Payload: {
+		Message: "ERROR.NOT_FOUND"
+	}
+}
 ```
