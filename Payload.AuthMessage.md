@@ -18,7 +18,8 @@ ws.send(JSON.stringify({
 {
 	Type: "AUTH_MESSAGE",
 	Payload: {
-		Message: "SUCCESS"
+		Message: "SUCCESS",
+		UsersList: ["loktionov129", "Scorpio92"]
 	}
 }
 // [error] server -> client
