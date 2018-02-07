@@ -2,7 +2,7 @@
 interface ChatMessage {
     Message: string;
     Time?: string;
-    UserName?: string;
+    Login?: string;
 }
 ```
 ```JavaScript
@@ -19,7 +19,7 @@ ws.send(JSON.stringify({
 	Payload: {
 		Message: "Hello World",
 		Time: 1515144030,
-		UserName: "admin2018"
+		Login: "admin2018"
 	}
 }
 ```
