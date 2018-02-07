@@ -5,3 +5,4 @@
 - List of Payload
   - [AUTH_MESSAGE](https://github.com/mpgp/WebSocketServer/wiki/Payload.AuthMessage)
   - [CHAT_MESSAGE](https://github.com/mpgp/WebSocketServer/wiki/Payload.ChatMessage)
+  - [USER_CONNECTION_MESSAGE](https://github.com/mpgp/WebSocketServer/wiki/Payload.UserConnectionMessage)
