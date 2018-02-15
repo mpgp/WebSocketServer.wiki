@@ -11,7 +11,7 @@ enum AuthStatusCode { ERROR, SUCCESS }
 ws.send(JSON.stringify({
 	Type: "AUTH_MESSAGE",
 	Payload: {
-		AuthToken: "0d788151ccfb3c0"
+		Token: "0d788151ccfb3c0"
 	}
 }));
 // [success] server -> client
