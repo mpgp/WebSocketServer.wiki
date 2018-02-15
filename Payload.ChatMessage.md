@@ -1,8 +1,8 @@
 ```TypeScript
 interface ChatMessage {
-    Message: string;
-    Time?: string;
     Login?: string;
+    Message: string;
+    Time?: number;
 }
 ```
 ```JavaScript
@@ -17,9 +17,9 @@ ws.send(JSON.stringify({
 {
 	Type: "CHAT_MESSAGE",
 	Payload: {
+		Login: "admin2018",
 		Message: "Hello World",
-		Time: 1515144030,
-		Login: "admin2018"
+		Time: 1515144030
 	}
 }
 ```
